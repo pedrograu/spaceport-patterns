@@ -1,0 +1,106 @@
+site_name: Spaceport Patterns
+site_description: Design patterns explained through one invented world, the Tycho Spaceport.
+repo_url: https://github.com/pedrograu/spaceport-patterns
+repo_name: spaceport-patterns
+edit_uri: edit/main/
+
+docs_dir: .
+site_dir: site
+
+exclude_docs: |
+  build/
+  site/
+  buildSrc/
+  gradle/
+  java/
+  kotlin/
+  python/
+  .pytest_cache/
+  pyproject.toml
+  .venv/
+  *.kts
+  gradlew
+  gradlew.bat
+  requirements.txt
+  mkdocs.yml
+  docs-hooks/
+  scripts/
+
+nav:
+  - Home: README.md
+  - The world: world.md
+  - Design principles: principles.md
+  - Patterns:
+      - Strategy: patterns/strategy/README.md
+      - Observer: patterns/observer/README.md
+      - Decorator: patterns/decorator/README.md
+      - Factory Method: patterns/factory-method/README.md
+      - Abstract Factory: patterns/abstract-factory/README.md
+      - Singleton: patterns/singleton/README.md
+      - Command: patterns/command/README.md
+      - Adapter: patterns/adapter/README.md
+      - Facade: patterns/facade/README.md
+      - Template Method: patterns/template-method/README.md
+      - Iterator: patterns/iterator/README.md
+      - Composite: patterns/composite/README.md
+      - State: patterns/state/README.md
+      - Proxy: patterns/proxy/README.md
+      - Model-View-Controller: patterns/mvc/README.md
+  - More patterns:
+      - Builder: patterns/builder/README.md
+      - Chain of Responsibility: patterns/chain-of-responsibility/README.md
+      - Bridge: patterns/bridge/README.md
+      - Flyweight: patterns/flyweight/README.md
+      - Interpreter: patterns/interpreter/README.md
+      - Mediator: patterns/mediator/README.md
+      - Memento: patterns/memento/README.md
+      - Prototype: patterns/prototype/README.md
+      - Visitor: patterns/visitor/README.md
+  - Living with patterns: living-with-patterns.md
+  - Contributing:
+      - Pattern template: pattern-template.md
+      - Notes for agents: AGENTS.md
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+hooks:
+  - docs-hooks/github_links.py
+
+plugins:
+  - same-dir
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

@@ -1,0 +1,29 @@
+[tool.pytest.ini_options]
+testpaths = ["patterns"]
+addopts = "--import-mode=importlib"
+pythonpath = [
+    "patterns/strategy/python",
+    "patterns/observer/python",
+    "patterns/decorator/python",
+    "patterns/factory-method/python",
+    "patterns/abstract-factory/python",
+    "patterns/singleton/python",
+    "patterns/command/python",
+    "patterns/adapter/python",
+    "patterns/facade/python",
+    "patterns/template-method/python",
+    "patterns/iterator/python",
+    "patterns/composite/python",
+    "patterns/state/python",
+    "patterns/proxy/python",
+    "patterns/builder/python",
+    "patterns/chain-of-responsibility/python",
+    "patterns/bridge/python",
+    "patterns/flyweight/python",
+    "patterns/interpreter/python",
+    "patterns/mediator/python",
+    "patterns/memento/python",
+    "patterns/prototype/python",
+    "patterns/visitor/python",
+    "patterns/mvc/python",
+]
